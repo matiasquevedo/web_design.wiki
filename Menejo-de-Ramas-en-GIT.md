@@ -4,9 +4,9 @@ Todas las ramas se deben crear a partir de master, con el comando:
 
 ### Nomenclatura de las ramas:
 El nombre de las ramas debe tener la siguiente sintaxis:
-`label/modulo/#numero_de_isue/tarea_a_realizar`
+`tipo/prioridad/dificultad/estado/modulo/#numero_de_isue/tareaRealizar`
 
-**Ejemplo**: `error/paginaIndex/#333/soluciono_problemas_responsive`
+**Ejemplo**: `error/paginaIndex/#333/solucionoProblemasResponsive`
 
 ### Información de una rama
 La principal herramienta para determinar qué archivos están en qué estado es el comando `git status`.
